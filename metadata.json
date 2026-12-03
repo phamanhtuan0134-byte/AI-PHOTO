@@ -1,0 +1,8 @@
+{
+  "name": "Update Fashion Studio",
+  "description": "An AI-powered virtual photoshoot application. Upload images of models and outfits, then use advanced controls to generate high-quality fashion photography in various styles and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

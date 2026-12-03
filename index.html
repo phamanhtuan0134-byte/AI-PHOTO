@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Update Fashion Studio</title>
+    <meta name="description" content="An AI-powered virtual photoshoot application. Upload images of models and outfits, then use advanced controls to generate high-quality fashion photography in various styles and settings." />
+    <meta property="og:title" content="Update Fashion Studio" />
+    <meta property="og:description" content="An AI-powered virtual photoshoot application. Upload images of models and outfits, then use advanced controls to generate high-quality fashion photography in various styles and settings." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* FONT IMPORT */
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;700&display=swap');
+
+      /* THEME DEFINITIONS */
+      :root {
+        --background-main: #F8F5F2;
+        --background-panel: #FFFFFF;
+        --background-soft: #EFEBE8;
+        --background-input: #FDFBF9;
+        --text-primary: #3D3D3D;
+        --text-secondary: #7A7A7A;
+        --text-tertiary: #9E9E9E;
+        --border-subtle: #DCD7D3;
+        --accent: #B8860B;
+        --accent-hover: #A07409;
+        --accent-text: #FFFFFF;
+        --danger: #C84B31;
+        --danger-hover: #B03A20;
+      }
+
+      html.dark {
+        --background-main: #1A1A1A;
+        --background-panel: #242424;
+        --background-soft: #2F2F2F;
+        --background-input: #2F2F2F;
+        --text-primary: #EAEAEA;
+        --text-secondary: #9E9E9E;
+        --text-tertiary: #757575;
+        --border-subtle: #424242;
+        --accent: #D4AF37;
+        --accent-hover: #B8962E;
+        --accent-text: #1A1A1A;
+        --danger: #D96C59;
+        --danger-hover: #C85B48;
+      }
+
+      /* BASE STYLES */
+      body {
+        background-color: var(--background-main);
+        color: var(--text-primary);
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      h1, h2, h3, h4, h5 {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Cormorant Garamond', 'serif'],
+            },
+            colors: {
+              'background-main': 'var(--background-main)',
+              'background-panel': 'var(--background-panel)',
+              'background-soft': 'var(--background-soft)',
+              'background-input': 'var(--background-input)',
+              'text-primary': 'var(--text-primary)',
+              'text-secondary': 'var(--text-secondary)',
+              'text-tertiary': 'var(--text-tertiary)',
+              'border-subtle': 'var(--border-subtle)',
+              'accent': 'var(--accent)',
+              'accent-hover': 'var(--accent-hover)',
+              'accent-text': 'var(--accent-text)',
+              'danger': 'var(--danger)',
+              'danger-hover': 'var(--danger-hover)',
+            },
+            borderRadius: {
+              'xl': '0.75rem',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
